@@ -1,7 +1,7 @@
 {
   "id": "AS45-A5761E3417BF9B0A3916",
   "holder": "AutoStudio.io",
-  "edition": "AS-1.0",
+  "edition": "AS-Free-1.0",
   "product": "AutoStudio.io · Режиссёр фотоклипов",
   "agent": "avto-photo-reels-director",
   "version": "2026.12.15.2",
@@ -10,6 +10,11 @@
   "transfer": false,
   "redistribution": false,
   "sublicensing": false,
-  "licensee": "individual-order",
-  "terms_sha256": "5d0071730b682c0c67c19942d180192ae2e6bf634d83bbb97e21c28bf94d70f2"
+  "licensee": "public",
+  "terms_sha256": "868d06a1c55e73013d2c4b3aafda104251db981416d1c849950854a98a5fe5ea",
+  "personal_use": true,
+  "business_use": true,
+  "fee_required": false,
+  "attribution": true,
+  "resale": false
 }

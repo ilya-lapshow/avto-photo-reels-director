@@ -1,7 +1,7 @@
 ---
 name: avto-photo-reels-director
 description: "Собирай из неподвижных снимков короткую историю для Reels."
-license: "AutoStudio.io | AS45-A5761E3417BF9B0A3916 | AS-1.0 | См. LICENSE.txt"
+license: "AutoStudio.io | AS45-A5761E3417BF9B0A3916 | AS-Free-1.0 | См. LICENSE.txt"
 ---
 # AutoStudio.io · Режиссёр фотоклипов
 Собирай из неподвижных снимков короткую историю для Reels.
@@ -32,4 +32,4 @@ license: "AutoStudio.io | AS45-A5761E3417BF9B0A3916 | AS-1.0 | См. LICENSE.txt
 
 ---
 
-© AutoStudio.io · AS45-A5761E3417BF9B0A3916 · AS-1.0. Коммерческая работа по договору. Передача и распространение навыка запрещены. См. LICENSE.txt.
+© AutoStudio.io · AS-Free-1.0. Условия бесплатного использования в LICENSE.txt.
